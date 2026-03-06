@@ -1,0 +1,309 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>إنفوجرافيك - الذاكرة الرقمية</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800&display=swap" rel="stylesheet">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Cairo', 'sans-serif'],
+                    },
+                    colors: {
+                        brand: {
+                            dark: '#1e3a8a', // Deep Blue
+                            primary: '#2563eb', // Blue
+                            light: '#dbeafe', // Light Blue
+                            accent: '#f59e0b', // Amber/Gold
+                            success: '#10b981', // Emerald Green
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        body { font-family: 'Cairo', sans-serif; background-color: #f8fafc; }
+        .glass-card {
+            background: rgba(255, 255, 255, 0.95);
+            backdrop-filter: blur(10px);
+            border: 1px solid rgba(255, 255, 255, 0.2);
+        }
+        .progress-bar {
+            transition: width 1.5s ease-in-out;
+        }
+    </style>
+</head>
+<body class="text-slate-800 antialiased p-4 md:p-8 flex justify-center items-center min-h-screen">
+
+    <!-- Infographic Container -->
+    <div class="max-w-4xl w-full bg-white rounded-3xl shadow-2xl overflow-hidden border border-slate-100">
+        
+        <!-- Header Section -->
+        <header class="bg-gradient-to-l from-brand-dark to-brand-primary text-white p-8 relative overflow-hidden">
+            <div class="absolute top-0 right-0 -mr-16 -mt-16 w-64 h-64 bg-white opacity-10 rounded-full blur-2xl"></div>
+            <div class="relative z-10 flex flex-col md:flex-row items-center justify-between">
+                <div class="text-center md:text-right mb-4 md:mb-0">
+                    <h1 class="text-3xl md:text-4xl font-extrabold mb-2 tracking-tight">جاهزية التحول الرقمي</h1>
+                    <p class="text-brand-light text-lg opacity-90">نتائج استشراف تقبل الهيئة التدريسية لمنصة "الذاكرة الرقمية"</p>
+                </div>
+                <div class="bg-white/20 p-4 rounded-2xl backdrop-blur-sm border border-white/30 text-center">
+                    <div class="text-sm font-semibold opacity-90 mb-1">عينة الدراسة</div>
+                    <div class="text-4xl font-black text-brand-accent">70</div>
+                    <div class="text-sm">أستاذاً</div>
+                </div>
+            </div>
+        </header>
+
+        <!-- Main Content -->
+        <main class="p-8">
+            
+            <!-- القسم الجديد: البطاقة التقنية -->
+            <div class="mb-14">
+                <div class="text-center mb-10">
+                    <span class="inline-block py-1 px-3 rounded-full bg-emerald-100 text-emerald-700 font-bold text-sm mb-2">نظرة عامة</span>
+                    <h2 class="text-3xl font-bold text-slate-800">البطاقة التقنية لمنصة "الذاكرة الرقمية"</h2>
+                    <div class="w-24 h-1 bg-brand-primary mx-auto mt-4 rounded-full"></div>
+                </div>
+
+                <!-- شبكة البطاقات الثلاث -->
+                <div class="grid grid-cols-1 md:grid-cols-3 gap-6 mb-10">
+                    <!-- البطاقة 1: التعريف -->
+                    <div class="bg-white border-t-4 border-emerald-500 rounded-2xl shadow-sm hover:shadow-md transition-shadow p-6 relative overflow-hidden">
+                        <div class="absolute -left-4 -top-4 opacity-5 text-emerald-500 text-7xl"><i class="fa-solid fa-address-card"></i></div>
+                        <h3 class="text-xl font-bold text-slate-800 mb-5 flex items-center gap-2">
+                            <i class="fa-solid fa-circle-info text-emerald-500"></i> التعريف بالمشروع
+                        </h3>
+                        <ul class="space-y-4 text-sm text-slate-700">
+                            <li><strong class="text-slate-900">اسم المنصة:</strong> الذاكرة الرقمية <br><span dir="ltr" class="text-xs text-slate-500 font-semibold">(Arabic Dept Archive)</span></li>
+                            <li><strong class="text-slate-900">الجهة المشرفة:</strong> رئاسة قسم اللغة العربية وآدابها.</li>
+                            <li><strong class="text-slate-900">الفئة المستهدفة:</strong> الطاقم الإداري، الأساتذة الباحثون.</li>
+                            <li><strong class="text-slate-900">الطبيعة التقنية:</strong> منصة ويب تفاعلية، سحابية، سهلة الوصول.</li>
+                        </ul>
+                    </div>
+
+                    <!-- البطاقة 2: الأهداف -->
+                    <div class="bg-white border-t-4 border-brand-primary rounded-2xl shadow-sm hover:shadow-md transition-shadow p-6 relative overflow-hidden">
+                        <div class="absolute -left-4 -top-4 opacity-5 text-brand-primary text-7xl"><i class="fa-solid fa-bullseye"></i></div>
+                        <h3 class="text-xl font-bold text-slate-800 mb-5 flex items-center gap-2">
+                            <i class="fa-solid fa-bullseye text-brand-primary"></i> الأهداف الاستراتيجية
+                        </h3>
+                        <ul class="space-y-4 text-sm text-slate-700">
+                            <li class="flex items-start gap-3"><i class="fa-solid fa-check text-brand-success mt-1"></i> <div><strong class="text-slate-900 block mb-1">الرقمنة الشاملة:</strong> الانتقال من التسيير الورقي التقليدي إلى التسيير الرقمي "صفر ورق".</div></li>
+                            <li class="flex items-start gap-3"><i class="fa-solid fa-check text-brand-success mt-1"></i> <div><strong class="text-slate-900 block mb-1">الشفافية الإدارية:</strong> تمكين الأستاذ من الوصول للقوانين المنظمة لمساره البيداغوجي.</div></li>
+                            <li class="flex items-start gap-3"><i class="fa-solid fa-check text-brand-success mt-1"></i> <div><strong class="text-slate-900 block mb-1">تحسين الحوكمة:</strong> تقليص الآجال الزمنية في معالجة الانشغالات البيداغوجية والعلمية.</div></li>
+                        </ul>
+                    </div>
+
+                    <!-- البطاقة 3: الخصائص -->
+                    <div class="bg-white border-t-4 border-brand-accent rounded-2xl shadow-sm hover:shadow-md transition-shadow p-6 relative overflow-hidden">
+                        <div class="absolute -left-4 -top-4 opacity-5 text-brand-accent text-7xl"><i class="fa-solid fa-microchip"></i></div>
+                        <h3 class="text-xl font-bold text-slate-800 mb-5 flex items-center gap-2">
+                            <i class="fa-solid fa-microchip text-brand-accent"></i> الخصائص التقنية
+                        </h3>
+                        <ul class="space-y-4 text-sm text-slate-700">
+                            <li class="flex items-start gap-3"><i class="fa-solid fa-mobile-screen-button text-brand-accent mt-1"></i> <div><strong class="text-slate-900 block mb-1">التوافقية (Responsiveness):</strong> المنصة متوافقة مع كافة الأجهزة (حاسوب، لوحة رقمية، هاتف).</div></li>
+                            <li class="flex items-start gap-3"><i class="fa-solid fa-server text-brand-accent mt-1"></i> <div><strong class="text-slate-900 block mb-1">سرعة الوصول:</strong> استضافة سحابية تضمن استمرارية الخدمة على مدار الساعة (24/7).</div></li>
+                            <li class="flex items-start gap-3"><i class="fa-solid fa-language text-brand-accent mt-1"></i> <div><strong class="text-slate-900 block mb-1">واجهة المستخدم:</strong> واجهة باللغة العربية، بسيطة وسهلة.</div></li>
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- جدول المحاور ومحاكاة الواجهة -->
+                <div class="grid grid-cols-1 lg:grid-cols-5 gap-6 mb-12">
+                    <!-- جدول المحاور الوظيفية -->
+                    <div class="bg-white rounded-2xl shadow-sm border border-slate-100 overflow-hidden lg:col-span-3">
+                        <div class="bg-emerald-600 text-white p-5">
+                            <h3 class="text-lg font-bold"><i class="fa-solid fa-table-list ml-2"></i> المحاور والوصف الوظيفي</h3>
+                        </div>
+                        <div class="overflow-x-auto">
+                            <table class="w-full text-right text-sm">
+                                <tbody>
+                                    <tr class="border-b border-slate-100 hover:bg-slate-50 transition-colors">
+                                        <td class="p-5 font-bold text-slate-800 bg-emerald-50/30 w-1/3 whitespace-nowrap">الجانب التنظيمي</td>
+                                        <td class="p-5 text-slate-600 font-medium">بنك للتشريعات الجامعية، والتعليمات الداخلية للكلية</td>
+                                    </tr>
+                                    <tr class="border-b border-slate-100 hover:bg-slate-50 transition-colors">
+                                        <td class="p-5 font-bold text-slate-800 bg-emerald-50/30 whitespace-nowrap">الجانب البيداغوجي</td>
+                                        <td class="p-5 text-slate-600 font-medium">رزنامات الامتحانات، توزيع الأعباء، وتوصيف المقاييس</td>
+                                    </tr>
+                                    <tr class="border-b border-slate-100 hover:bg-slate-50 transition-colors">
+                                        <td class="p-5 font-bold text-slate-800 bg-emerald-50/30 whitespace-nowrap">الجانب العلمي</td>
+                                        <td class="p-5 text-slate-600 font-medium">قاعدة بيانات لروابط المجلات العلمية، منصات البحث (ASJP)</td>
+                                    </tr>
+                                    <tr class="hover:bg-slate-50 transition-colors">
+                                        <td class="p-5 font-bold text-slate-800 bg-emerald-50/30 whitespace-nowrap">التواصل التفاعلي</td>
+                                        <td class="p-5 text-slate-600 font-medium">واجهة لإيداع الطعون، طلبات التعديل والمقترحات الهادفة</td>
+                                    </tr>
+                                </tbody>
+                            </table>
+                        </div>
+                    </div>
+
+                    <!-- محاكاة واجهات المنصة -->
+                    <div class="bg-slate-50 rounded-2xl shadow-inner border border-slate-200 p-6 flex flex-col items-center justify-center relative lg:col-span-2 overflow-hidden">
+                         <div class="absolute top-4 right-4 bg-brand-dark text-white text-xs font-bold px-4 py-1.5 rounded-full shadow-md z-20">واجهة المنصة</div>
+                         
+                         <div class="flex gap-3 mt-8 items-end justify-center w-full">
+                             <!-- هاتف 1 -->
+                             <div class="w-20 h-44 bg-white rounded-[1.2rem] border-[3px] border-slate-800 shadow-xl relative overflow-hidden transform rotate-[-8deg] hover:rotate-0 transition-transform duration-300">
+                                 <div class="absolute top-0 inset-x-0 h-2.5 bg-slate-800 rounded-b-md w-8 mx-auto"></div>
+                                 <div class="h-12 bg-indigo-900 w-full mt-2"></div>
+                                 <div class="p-2 grid grid-cols-2 gap-1 mt-1">
+                                    <div class="h-5 bg-slate-100 rounded-sm"></div><div class="h-5 bg-slate-100 rounded-sm"></div>
+                                    <div class="h-5 bg-slate-100 rounded-sm"></div><div class="h-5 bg-slate-100 rounded-sm"></div>
+                                    <div class="h-5 bg-slate-100 rounded-sm col-span-2 mt-1"></div>
+                                 </div>
+                             </div>
+                             <!-- هاتف 2 (في المنتصف) -->
+                             <div class="w-28 h-52 bg-white rounded-[1.5rem] border-[4px] border-slate-800 shadow-2xl relative overflow-hidden z-10">
+                                 <div class="absolute top-0 inset-x-0 h-3 bg-slate-800 rounded-b-lg w-10 mx-auto"></div>
+                                 <div class="h-16 bg-emerald-600 w-full mt-2 flex flex-col items-center justify-center text-white">
+                                     <i class="fa-solid fa-graduation-cap text-sm mb-1"></i>
+                                     <span class="text-[8px] font-bold">الذاكرة الرقمية</span>
+                                 </div>
+                                 <div class="p-2.5 grid grid-cols-2 gap-2 mt-1">
+                                    <div class="h-8 bg-slate-50 border border-slate-100 rounded shadow-sm"></div>
+                                    <div class="h-8 bg-slate-50 border border-slate-100 rounded shadow-sm"></div>
+                                    <div class="h-8 bg-slate-50 border border-slate-100 rounded shadow-sm"></div>
+                                    <div class="h-8 bg-slate-50 border border-slate-100 rounded shadow-sm"></div>
+                                    <div class="h-8 bg-emerald-50 border border-emerald-100 rounded shadow-sm col-span-2"></div>
+                                 </div>
+                             </div>
+                             <!-- هاتف 3 -->
+                             <div class="w-20 h-44 bg-white rounded-[1.2rem] border-[3px] border-slate-800 shadow-xl relative overflow-hidden transform rotate-[8deg] hover:rotate-0 transition-transform duration-300">
+                                 <div class="absolute top-0 inset-x-0 h-2.5 bg-slate-800 rounded-b-md w-8 mx-auto"></div>
+                                 <div class="h-12 bg-brand-primary w-full mt-2"></div>
+                                 <div class="p-2 space-y-1.5 mt-2">
+                                    <div class="h-3 bg-slate-100 rounded-sm w-full"></div>
+                                    <div class="h-3 bg-slate-100 rounded-sm w-3/4"></div>
+                                    <div class="h-3 bg-slate-100 rounded-sm w-5/6"></div>
+                                    <div class="h-3 bg-slate-100 rounded-sm w-4/5"></div>
+                                 </div>
+                             </div>
+                         </div>
+                    </div>
+                </div>
+                
+                <!-- فاصل استشراف الدراسة -->
+                <div class="flex items-center gap-4 mb-10 pt-4">
+                    <div class="h-px bg-slate-200 flex-1"></div>
+                    <div class="text-brand-primary bg-blue-50 px-4 py-1.5 rounded-full text-sm font-bold border border-blue-100"><i class="fa-solid fa-chart-pie ml-2"></i> الجزء الثاني: دراسة الاستشراف</div>
+                    <div class="h-px bg-slate-200 flex-1"></div>
+                </div>
+            </div>
+
+            <!-- Hero Stat (Consensus) -->
+            <div class="mb-10 text-center">
+                <h2 class="text-2xl font-bold text-slate-700 mb-6">مؤشر القبول العام</h2>
+                <div class="flex justify-center items-center">
+                    <div class="relative w-48 h-48 flex justify-center items-center rounded-full border-8 border-brand-light">
+                        <!-- Simulated SVG Circle Chart -->
+                        <svg class="absolute inset-0 w-full h-full transform -rotate-90" viewBox="0 0 36 36">
+                            <path class="text-brand-success" stroke-dasharray="85, 100" stroke="currentColor" stroke-width="3" fill="none" d="M18 2.0845 a 15.9155 15.9155 0 0 1 0 31.831 a 15.9155 15.9155 0 0 1 0 -31.831" />
+                        </svg>
+                        <div class="text-center">
+                            <span class="text-5xl font-black text-brand-dark">85%</span>
+                            <span class="block text-sm font-semibold text-slate-500 mt-1">تأييد تام</span>
+                            <span class="block text-xs text-brand-success font-bold bg-green-50 rounded-full px-2 py-1 mt-1">(60 أستاذاً)</span>
+                        </div>
+                    </div>
+                </div>
+                <p class="mt-4 text-slate-600 font-medium max-w-xl mx-auto">أبدى الأغلبية الساحقة تأييدهم لاعتماد المنصة كبديل عصري للتعاملات الورقية، مما يعكس نضجاً في الوعي التقني داخل القسم.</p>
+            </div>
+
+            <!-- Detailed Metrics (Grid) -->
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-6 mb-10">
+                
+                <!-- Metric 1 -->
+                <div class="glass-card bg-slate-50 p-6 rounded-2xl shadow-sm hover:shadow-md transition-shadow">
+                    <div class="w-12 h-12 bg-blue-100 text-brand-primary rounded-full flex items-center justify-center text-xl mb-4">
+                        <i class="fa-solid fa-language"></i>
+                    </div>
+                    <h3 class="text-lg font-bold text-slate-800 mb-2">سهولة الولوج</h3>
+                    <p class="text-sm text-slate-600 mb-4 h-16">إجماع على أن الواجهة باللغة العربية تزيل العوائق التقنية أمام المستخدمين.</p>
+                    <div class="relative pt-1">
+                        <div class="flex mb-2 items-center justify-between">
+                            <div><span class="text-xs font-semibold inline-block text-brand-primary">نسبة التوافق</span></div>
+                            <div class="text-right"><span class="text-sm font-bold text-brand-dark">92%</span></div>
+                        </div>
+                        <div class="overflow-hidden h-2 mb-4 text-xs flex rounded bg-blue-100">
+                            <div style="width:92%" class="progress-bar shadow-none flex flex-col text-center whitespace-nowrap text-white justify-center bg-brand-primary rounded-full"></div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Metric 2 -->
+                <div class="glass-card bg-slate-50 p-6 rounded-2xl shadow-sm hover:shadow-md transition-shadow">
+                    <div class="w-12 h-12 bg-amber-100 text-brand-accent rounded-full flex items-center justify-center text-xl mb-4">
+                        <i class="fa-solid fa-bullseye"></i>
+                    </div>
+                    <h3 class="text-lg font-bold text-slate-800 mb-2">الجدوى البيداغوجية</h3>
+                    <p class="text-sm text-slate-600 mb-4 h-16">حاجة ماسة لبوابة موحدة للاطلاع على القوانين، المناشير، ورزنامات الامتحانات.</p>
+                    <div class="relative pt-1">
+                        <div class="flex mb-2 items-center justify-between">
+                            <div><span class="text-xs font-semibold inline-block text-brand-accent">نسبة التوافق</span></div>
+                            <div class="text-right"><span class="text-sm font-bold text-brand-dark">88%</span></div>
+                        </div>
+                        <div class="overflow-hidden h-2 mb-4 text-xs flex rounded bg-amber-100">
+                            <div style="width:88%" class="progress-bar shadow-none flex flex-col text-center whitespace-nowrap text-white justify-center bg-brand-accent rounded-full"></div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Metric 3 -->
+                <div class="glass-card bg-slate-50 p-6 rounded-2xl shadow-sm hover:shadow-md transition-shadow">
+                    <div class="w-12 h-12 bg-emerald-100 text-brand-success rounded-full flex items-center justify-center text-xl mb-4">
+                        <i class="fa-solid fa-file-arrow-up"></i>
+                    </div>
+                    <h3 class="text-lg font-bold text-slate-800 mb-2">الرقمنة الإجرائية</h3>
+                    <p class="text-sm text-slate-600 mb-4 h-16">تفضيل إيداع الملفات والطعون إلكترونياً لتوفير الوقت وتعزيز الشفافية.</p>
+                    <div class="relative pt-1">
+                        <div class="flex mb-2 items-center justify-between">
+                            <div><span class="text-xs font-semibold inline-block text-brand-success">نسبة التوافق</span></div>
+                            <div class="text-right"><span class="text-sm font-bold text-brand-dark">90%</span></div>
+                        </div>
+                        <div class="overflow-hidden h-2 mb-4 text-xs flex rounded bg-emerald-100">
+                            <div style="width:90%" class="progress-bar shadow-none flex flex-col text-center whitespace-nowrap text-white justify-center bg-brand-success rounded-full"></div>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+
+            <!-- Fears to Solutions Section -->
+            <div class="bg-brand-dark rounded-2xl p-6 text-white relative overflow-hidden">
+                <div class="absolute -right-10 -bottom-10 opacity-10">
+                    <i class="fa-solid fa-wifi text-9xl"></i>
+                </div>
+                <div class="relative z-10 flex flex-col md:flex-row items-center gap-6">
+                    <div class="bg-white/10 p-4 rounded-xl shrink-0">
+                        <i class="fa-solid fa-lightbulb text-3xl text-brand-accent"></i>
+                    </div>
+                    <div>
+                        <h4 class="text-xl font-bold mb-2">استباق التحديات: شمولية الخدمة</h4>
+                        <p class="text-blue-100 text-sm leading-relaxed">
+                            استجابةً للملاحظات المتعلقة بتذبذب شبكة الإنترنت لدى بعض الأساتذة؛ <span class="text-brand-accent font-bold">تم تكييف المنصة برمجياً لتعمل بأقل سرعة تدفق ممكنة (Low-Bandwidth Optimized)</span>، مما يضمن وصولاً عادلاً ومستمراً لجميع أفراد الهيئة التدريسية دون استثناء.
+                        </p>
+                    </div>
+                </div>
+            </div>
+
+        </main>
+
+        <!-- Footer -->
+        <footer class="bg-slate-100 border-t border-slate-200 p-6 text-center">
+            <p class="text-slate-700 font-bold text-lg">
+                "اعتماد المنصة هو استجابة فعلية لتطلعات الأساتذة، وليس مجرد إجراء تنظيمي."
+            </p>
+        </footer>
+
+    </div>
+
+</body>
+</html>
